@@ -1,0 +1,12 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor swap files
+*~
+*.swp
+
+# Logs / builds
+*.log
+node_modules/
+dist/
